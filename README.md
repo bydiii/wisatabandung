@@ -1,26 +1,19 @@
-# Flutter UI Fundamentals — Tourist Destination App
+# Wisata Bandung
 
-Aplikasi mobile berbasis **Flutter** yang mengimplementasikan dasar-dasar pembuatan tampilan (_UI layouting_), navigasi antarhalaman, serta pengelolaan _state_ (`StatelessWidget` dan `StatefulWidget`).
+Aplikasi mobile berbasis **Flutter** yang menampilkan informasi dan detail destinasi wisata di Bandung dengan tata letak responsif, *scrollable*, dan galeri gambar horizontal.
 
 ## Fitur Utama
-
-- **Menu Navigasi (`main.dart`):** Berpindah antarhalaman menggunakan `Navigator.push`.
-- **Stateless Widget (`stateless_page.dart`):** Menampilkan tampilan statis menggunakan komponen bawaan dan custom widget (`Heading`).
-- **Stateful Widget (`stateful_page.dart`):** Mengubah ukuran teks secara dinamis saat tombol ditekan menggunakan `setState()`.
-- **Detail Tempat Wisata (`detail_wisata_page.dart`):** Halaman informasi destinasi **Kawah Putih Ciwidey** dengan tata letak _scrollable_ dan tombol **Favorit** interaktif.
+- **Detail Tempat Wisata:** Menampilkan informasi lengkap destinasi wisata (seperti Kawah Putih Ciwidey) dengan deskripsi, lokasi, jam operasional, dan harga tiket.
+- **Responsive & Scrollable Layout:** Tata letak yang nyaman dijelajahi di berbagai ukuran layar.
+- **Galeri Gambar Horizontal:** Menampilkan foto-foto destinasi wisata dalam daftar yang dapat digeser ke samping.
+- **Tombol Favorit Interaktif:** Menandai destinasi favorit secara langsung di dalam halaman detail.
 
 ## Teknologi yang Digunakan
-
 - **Framework:** Flutter
 - **Bahasa:** Dart
 - **UI:** Material Design 3
 
-## Struktur Folder (`lib/`)
-
-```text
-lib/
-├── main.dart                 # Halaman utama & menu navigasi
-├── stateless_page.dart       # Contoh StatelessWidget
-├── stateful_page.dart        # Contoh StatefulWidget
-└── detail_wisata_page.dart   # Halaman detail tempat wisata
-```
+## Cara Menjalankan
+1. Clone repository ini:
+   ```bash
+   git clone [https://github.com/bydiii/wisatabandung.git](https://github.com/bydiii/wisatabandung.git)
